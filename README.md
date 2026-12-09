@@ -11,7 +11,7 @@
 
 <div align="center">
   <a href="https://makrozai.github.io/"><img src="https://img.shields.io/badge/Website-b342e8?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Website" /></a>
-  <a href="https://makrozai.github.io/brand/"><img src="https://img.shields.io/badge/Brand_Manual-eb99ff?style=for-the-badge&logo=bookmark&logoColor=250d3a" alt="Brand manual" /></a>
+  <a href="https://makrozai.github.io/brand/"><img src="https://img.shields.io/badge/Brand_Manual-eb99ff?style=for-the-badge&logo=bookmark&logoColor=0d0a16" alt="Brand manual" /></a>
   <a href="https://linkedin.com/in/makrozai/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://github.com/makrozai"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
   <a href="https://twitch.tv/makrozai"><img src="https://img.shields.io/badge/Twitch-9146FF?style=for-the-badge&logo=twitch&logoColor=white" alt="Twitch" /></a>
@@ -21,25 +21,6 @@
 </div>
 
 <br>
-
----
-
-## 🎨 Brand
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/makrozai/makrozai/main/public/nix.svg" alt="Nix, the makrozai mascot" width="64" height="60" />
-</p>
-
-**Nix** is a space cat with a diamond on its forehead: the diamond stands for precision and
-intelligence, the feline for technical agility, and the mystical look for the bold side of the
-brand. Full rules, logo usage and voice live in the [brand manual](https://makrozai.github.io/brand/).
-
-| Cream | Orchid | Violet | Medium violet | Ink |
-|:---:|:---:|:---:|:---:|:---:|
-| `#fffaca` | `#eb99ff` | `#b342e8` | `#5e1d89` | `#250d3a` |
-| Text | Accent | Primary | Depth | Background |
-
----
 
 ## 🚀 About Me
 
@@ -52,8 +33,6 @@ Recently, my focus has expanded deeply into **AI Engineering**, integrating cutt
 - 💻 **Frontend & Full Stack Architecture:** Expert in crafting highly modular, responsive web interfaces using React.js/Next.js and Vue.js, backed by scalable cloud architectures (AWS, Azure) and solid CI/CD pipelines.
 - 🎓 **Education:** Currently completing my Systems & Informatics Engineering degree.
 - 📍 **Location:** Lima, Peru (GMT-5).
-
----
 
 ## 🛠️ Skills & Technologies
 
@@ -83,8 +62,6 @@ Recently, my focus has expanded deeply into **AI Engineering**, integrating cutt
 <img src="https://img.shields.io/badge/Docker-2CA5E0?style=for-the-badge&logo=docker&logoColor=white" />
 
 </div>
-
----
 
 ## 📁 Featured Work
 
@@ -123,8 +100,6 @@ Recently, my focus has expanded deeply into **AI Engineering**, integrating cutt
   </tr>
 </table>
 
----
-
 ## ✍️ Writing
 
 Engineering notes taken from those projects, in [Spanish and English](https://makrozai.github.io/blog/):
@@ -132,13 +107,20 @@ Engineering notes taken from those projects, in [Spanish and English](https://ma
 - [Eligiusmc: arquitectura hexagonal y paquetes de red en plugins de Minecraft](https://makrozai.github.io/blog/eligiusmc-hexagonal-packets/)
 - [nayra-ui: cómo construí un design system con React 19, Atomic Design y tokens](https://makrozai.github.io/blog/nayra-ui-design-system/)
 
----
+## 🎨 Brand
+
+**Nix**, a space cat with a diamond on its forehead: the diamond stands for precision and intelligence, the feline for technical agility, and the mystical look for the bold side of the brand. Logo usage, type and voice live in the [brand manual](https://makrozai.github.io/brand/).
+
+| Cream | Orchid | Violet | Medium violet | Ink |
+|:---:|:---:|:---:|:---:|:---:|
+| `#fffaca` | `#eb99ff` | `#b342e8` | `#5e1d89` | `#0d0a16` |
+| Text | Accent | Primary | Depth | Background |
 
 ## 📊 Analytics & Activity
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=makrozai&show_icons=true&bg_color=250d3a&title_color=b342e8&text_color=fffaca&icon_color=b342e8&border_color=5e1d89&hide_border=true" alt="makrozai stats" height="170" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=makrozai&layout=compact&bg_color=250d3a&title_color=b342e8&text_color=fffaca&icon_color=b342e8&border_color=5e1d89&hide_border=true" alt="makrozai languages" height="170" />
+  <img src="https://github-readme-stats.vercel.app/api?username=makrozai&show_icons=true&bg_color=0d0a16&title_color=b342e8&text_color=fffaca&icon_color=b342e8&border_color=5e1d89&hide_border=true" alt="makrozai stats" height="170" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=makrozai&layout=compact&bg_color=0d0a16&title_color=b342e8&text_color=fffaca&icon_color=b342e8&border_color=5e1d89&hide_border=true" alt="makrozai languages" height="170" />
 </div>
 
 <br>
