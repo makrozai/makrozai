@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>makrozai — sitio movido</title>
+    <meta name="robots" content="noindex, follow" />
+    <link rel="canonical" href="https://makrozai.github.io/" />
+    <script>
+      // The site moved from /makrozai/<path> to /<path>. Strip the old prefix
+      // and forward the visitor, keeping the query string and hash.
+      (function () {
+        var oldPrefix = '/makrozai';
+        var path = location.pathname;
+        var rest =
+          path === oldPrefix || path.indexOf(oldPrefix + '/') === 0
+            ? path.slice(oldPrefix.length)
+            : path;
+        if (!rest || rest === '') rest = '/';
+        location.replace(
+          'https://makrozai.github.io' + rest + location.search + location.hash
+        );
+      })();
+    </script>
+  </head>
+  <body>
+    <p>
+      El sitio se mudó a
+      <a href="https://makrozai.github.io/">makrozai.github.io</a>.
+    </p>
+  </body>
+</html>

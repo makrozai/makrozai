@@ -1,13 +1,17 @@
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=30&pause=1000&color=9370DB&center=true&vCenter=true&width=600&lines=Hi,+I'm+Marco+(makrozai)+%F0%9F%91%8B;Full+Stack+%26+Frontend+Engineer;AI+%26+LLM+Engineer;Developer+Experience+(DX)" alt="Typing SVG" />
+  <img src="https://raw.githubusercontent.com/makrozai/makrozai/main/public/nix.svg" alt="makrozai isotype" width="96" height="90" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=30&pause=1000&color=b342e8&center=true&vCenter=true&width=600&lines=Hi,+I'm+Marco+(makrozai)+%F0%9F%91%8B;Full+Stack+%26+Frontend+Engineer;AI+%26+LLM+Engineer;Developer+Experience+(DX)" alt="Typing SVG" />
 </div>
 
 <p align="center">
-  <strong>Building highly scalable web architectures and AI-driven solutions.</strong><br>
+  <strong>Code that thinks ahead.</strong><br>
+  <em>Building highly scalable web architectures and AI-driven solutions.</em><br>
   <em>Specializing in Developer Infrastructure, Product Sense, and Artificial Intelligence</em>
 </p>
 
 <div align="center">
+  <a href="https://makrozai.github.io/"><img src="https://img.shields.io/badge/Website-b342e8?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Website" /></a>
+  <a href="https://makrozai.github.io/brand/"><img src="https://img.shields.io/badge/Brand_Manual-eb99ff?style=for-the-badge&logo=bookmark&logoColor=250d3a" alt="Brand manual" /></a>
   <a href="https://linkedin.com/in/makrozai/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://github.com/makrozai"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
   <a href="https://twitch.tv/makrozai"><img src="https://img.shields.io/badge/Twitch-9146FF?style=for-the-badge&logo=twitch&logoColor=white" alt="Twitch" /></a>
@@ -20,9 +24,26 @@
 
 ---
 
+## 🎨 Brand
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/makrozai/makrozai/main/public/nix.svg" alt="Nix, the makrozai mascot" width="64" height="60" />
+</p>
+
+**Nix** is a space cat with a diamond on its forehead: the diamond stands for precision and
+intelligence, the feline for technical agility, and the mystical look for the bold side of the
+brand. Full rules, logo usage and voice live in the [brand manual](https://makrozai.github.io/brand/).
+
+| Cream | Orchid | Violet | Medium violet | Ink |
+|:---:|:---:|:---:|:---:|:---:|
+| `#fffaca` | `#eb99ff` | `#b342e8` | `#5e1d89` | `#250d3a` |
+| Text | Accent | Primary | Depth | Background |
+
+---
+
 ## 🚀 About Me
 
-I am a **Professional Full Stack & Frontend Engineer** with **8 years of experience** building scalable, high-performance applications. I specialize in architecting complex systems and empowering teams through world-class developer tooling. 
+I am a **Professional Full Stack & Frontend Engineer** with **8 years of experience** building scalable, high-performance applications. I specialize in architecting complex systems and empowering teams through world-class developer tooling.
 
 Recently, my focus has expanded deeply into **AI Engineering**, integrating cutting-edge models into production environments.
 
@@ -37,13 +58,13 @@ Recently, my focus has expanded deeply into **AI Engineering**, integrating cutt
 ## 🛠️ Skills & Technologies
 
 <div align="center">
-  
+
 ### 🤖 AI & Machine Learning
 <img src="https://img.shields.io/badge/Claude_AI-D97757?style=for-the-badge&logo=anthropic&logoColor=white" />
 <img src="https://img.shields.io/badge/OpenAI_LLMs-412991?style=for-the-badge&logo=openai&logoColor=white" />
 <img src="https://img.shields.io/badge/DeepSeek-0055FF?style=for-the-badge&logoColor=white" />
-<img src="https://img.shields.io/badge/OpenCode-9370DB?style=for-the-badge&logoColor=white" />
-<img src="https://img.shields.io/badge/Prompt_Engineering-9370DB?style=for-the-badge&logoColor=white" />
+<img src="https://img.shields.io/badge/OpenCode-b342e8?style=for-the-badge&logoColor=white" />
+<img src="https://img.shields.io/badge/Prompt_Engineering-b342e8?style=for-the-badge&logoColor=white" />
 
 ### 🌐 Frontend & Frameworks
 <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
@@ -104,11 +125,20 @@ Recently, my focus has expanded deeply into **AI Engineering**, integrating cutt
 
 ---
 
+## ✍️ Writing
+
+Engineering notes taken from those projects, in [Spanish and English](https://makrozai.github.io/blog/):
+
+- [Eligiusmc: arquitectura hexagonal y paquetes de red en plugins de Minecraft](https://makrozai.github.io/blog/eligiusmc-hexagonal-packets/)
+- [nayra-ui: cómo construí un design system con React 19, Atomic Design y tokens](https://makrozai.github.io/blog/nayra-ui-design-system/)
+
+---
+
 ## 📊 Analytics & Activity
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=makrozai&show_icons=true&bg_color=0D1117&title_color=9370DB&text_color=C9D1D9&icon_color=9370DB&border_color=30363D&hide_border=true" alt="makrozai stats" height="170" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=makrozai&layout=compact&bg_color=0D1117&title_color=9370DB&text_color=C9D1D9&icon_color=9370DB&border_color=30363D&hide_border=true" alt="makrozai languages" height="170" />
+  <img src="https://github-readme-stats.vercel.app/api?username=makrozai&show_icons=true&bg_color=250d3a&title_color=b342e8&text_color=fffaca&icon_color=b342e8&border_color=5e1d89&hide_border=true" alt="makrozai stats" height="170" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=makrozai&layout=compact&bg_color=250d3a&title_color=b342e8&text_color=fffaca&icon_color=b342e8&border_color=5e1d89&hide_border=true" alt="makrozai languages" height="170" />
 </div>
 
 <br>
